@@ -1,0 +1,13 @@
+ELENCO E SETS DO 002 (hz-qi) PRONTOS (agente 0, 17/11/2026) · detalhes: README.md desta pasta, seção "002 (hz-qi)". Nada do 001 mudou.
+import { elencoCard, elencoHead, tresQuartos, CELESTE_POSE, GENESIO_POSE, cachorroCard, cachorroRabo } from "../../lib/hz/elenco";
+import { HzSetsWorld, setDesc, SET_QI, LIGHT_QI, QiDesc, CABECA, BRASILIA, TELAO, MEM_IDX } from "../../lib/hz/sets";
+CELESTE (elenco "celeste") · elencoCard("celeste", "<pose>", "celeste", pos) · poses: neutra / praOntem (dedo no relógio) / ordena / abrePasta / celular / portao (tablet, Cap 5) / praAmanha · pasta URGENTE sempre debaixo do braço (some se pasta/tablet na mão)
+CELESTE_AZUL (elenco "celesteAzul") · mesmas poses, pasta AZUL (cascata do Cap 5)
+GENESIO (elenco "genesio") = PROFESSOR do kit · poses: neutro / cadeConta / empurraOculos / olhaFolha / telefone (coordenação) / contaAqui (sorriso+joinha) / reclama
+cachorroCard(slot, pos, { pose: "empe"|"sentado"|"deitado", rabo: cachorroRabo(f), feliz, coleira: "#cor", plaquinha: "GÊNIO", olho: "n"|"fechado"|"triste", dir: 1|-1, size: 0.62 }) · drawCachorro(g, opt)
+props novos (hero.ts, qualquer personagem): pR/pL "pasta" | "pastaAberta" | "tablet" · drawPasta(pen, x, y, escala, cor)
+SET 10 DENTRO DA CABEÇA (cabeca.ts): câmera em CABECA.cams.<geral|drone|rua|nome|tubo|setima|queda> · marks hz/praca/nome/tubo/setima/mem[i]/eqSlot[k] · QiDesc: mem{i:0..1}, memFall{i:0..1}, eqIn{k:0..1}, voce 0..1, nome 0..1, cidade 0..1 · MEM_IDX.cachorro/coxinha/maeCantando/gol/aniversario/caminhoEscola/nome/setima[6] · luz LIGHT_QI.cabeca (CANAL_D com rim: 1)
+SET 11 BRASÍLIA (brasilia.ts): BRASILIA.cams.<geral|dollyMesa|ombroHz|celeste|cima|pasta|janela> · marks hzPonta/celeste/hzMesa/pastaNaoUrgente/mesaTopo/janela/cadeiras[] · QiDesc: pastasVoam 0..1 · luz LIGHT_QI.brasilia
+SET 12 TELÃO DO MUNDO (telao.ts): TELAO.cams.<geral|costas|grua|drone|micOff|lado> · marks hz/parede/micOff/janela[0..192] · QiDesc: aplauso 0..1, telaoLuz 0..1 · luz LIGHT_QI.telao (CANAL_D com rim: 1)
+mundo: make = () => new HzSetsWorld() (os 3 sets novos já estão no BUILDERS) · describe: setDesc(cam, LIGHT_QI.x, { ...controles, cards }) as QiDesc
+prancha: longos/hz-qi/elenco-novo.jpg · stills: sandbox src/sandboxes/hzqielenco (comps HzQiElenco / HzQiSets), out/hzqielenco/stills.bat

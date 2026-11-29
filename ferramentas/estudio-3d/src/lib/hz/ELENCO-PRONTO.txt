@@ -1,0 +1,8 @@
+ELENCO E SETS PRONTOS (agente 0, 16/11/2026) · detalhes nas seções "ELENCO" e "SETS" do README.md desta pasta.
+import { elencoCard, elencoHead, tresQuartos, MAE_POSE, ZE_POSE, VALTER_POSE, KAIQUE_POSE, LEAO_POSE } from "../../lib/hz/elenco";
+import { HzSetsWorld, SET, LIGHT, setDesc, QUARTO, CELULAR, RUA, PADARIA, AGENCIA, CASA, STAIR, brl, HzDesc } from "../../lib/hz/sets";
+elencoCard("ze", "anotando", "ze", PADARIA.marks.ze) · quem: mae | ze | valter | kaique | leao · 3/4: tresQuartos(pose, ±1) · costas: { ...pose, back: true } · close: elencoHead
+poses: mae neutra/desconfiada/golpe/orgulhosa/chorando/celular · ze neutro/anotando/suspira/cobrando/surpreso/feliz · valter serio/conversar/gravata/suando/telefone/susto · kaique interesse/toContigo/abraco/olhoNoSaldo/celular · leao serio/prancheta/bate/sorriso/aponta
+mundo: make = () => new HzSetsWorld() (sets do capítulo: new HzSetsWorld({ 10: builder })) · câmera absoluta; set = round(cam.x/1600): 0 quarto · 1 celular · 2 rua · 3 padaria · 4 agência · 5 casa
+câmeras-base: XXX.cams.<nome> {pos,look,fov,nota} · marcas: XXX.marks.<nome> · controles HzDesc: pile heap city dim clock lamp tela camSeg porta noShadow
+prancha: testes/CANAL_D-2026-11-16/elenco.jpg · stills: comps HzElenco / HzSets no sandbox src/sandboxes/hzelenco (out/hzelenco/sheet.bat, sets.bat)

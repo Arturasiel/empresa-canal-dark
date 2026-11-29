@@ -1,0 +1,41 @@
+# dependências e builds
+node_modules/
+out/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# mídia pesada
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.m4a
+*.flac
+# wav: só os SFX pequenos de ferramentas/edicao/sfx entram
+*.wav
+!ferramentas/edicao/sfx/*.wav
+*.psd
+
+# modelos
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+
+# segredos
+.env
+.env.*
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# sistema
+.DS_Store
+Thumbs.db

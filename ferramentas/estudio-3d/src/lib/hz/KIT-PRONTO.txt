@@ -1,0 +1,3 @@
+import { CANAL_D, HZ_POSE, hzPose, hzCard, hzHeadCard, hzWind, PROFESSOR, COLEGAS, hzExtra, hzFpCard, drawFirstPerson } from "../../lib/hz/hero";
+d.cards.push(hzCard(CANAL_D, { ...keyedS(f, HZ_POSE.neutro, [[wf("x"), HZ_POSE.susto]], 8), wind: hzWind(f) }, "hz", [x, 0, z], 1.7, 1.5));  // fundo escuro: rim: 1 · close: hzHeadCard · 1ª pessoa: hzFpCard no update do World
+16:9: <ShotView w={1920} h={1080} .../> (lib/stage.tsx) · poses/campos/paleta/coadjuvantes: src/lib/hz/README.md · prancha: testes/CANAL_D-2026-11-16/personagem.jpg · moletom LARANJA #F08A24 + logo Z (padrão; outra cor: {...CANAL_D, id, top, topSh})
